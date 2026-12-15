@@ -1,5 +1,6 @@
 weapons/*
 !weapons/.gitkeep
+!weapons/raw
 weapons/raw/*
 !weapons/raw/.gitkeep
 
